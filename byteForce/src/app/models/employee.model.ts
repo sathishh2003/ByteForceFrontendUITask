@@ -1,5 +1,5 @@
 export interface Employee {
-  employeeId?: number;
+  employeeId: number;
   firstName?: string | null;
   lastName?: string | null;
   email?: string | null;

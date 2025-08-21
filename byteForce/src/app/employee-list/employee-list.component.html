@@ -1,24 +1,27 @@
-    <p>Employee List works!</p>
+<div class="employee-container">
+  <h2>Employees</h2>
+  <button routerLink="/employees/create" class="btn add-btn">Add Employee</button>
 
-    <div class="container">
-      <h2>Employees</h2>
-      <button routerLink="/employees/create" class="btn btn-primary">Add Employee</button>
-      <table class="table mt-3" *ngIf="employees.length > 0">
-        <thead>
-          <tr>
-            <th>Id</th><th>Name</th><th>Email</th><th>Active</th><th>Actions</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr *ngFor="let e of employees">
-            <td>{{ e.employeeId }}</td>
-            <td>{{ e.firstName }} {{ e.lastName }}</td>
-            <td>{{ e.email }}</td>
-            <td>{{ e.isActive ? 'Yes' : 'No' }}</td>
-            <td>
-              <a [routerLink]="['/employees/edit', e.employeeId]" class="btn btn-sm btn-warning">Edit</a>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+  <table class="employee-table" *ngIf="employees.length > 0">
+    <thead>
+      <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let e of employees">
+        <td>{{ e.employeeId }}</td>
+        <td>{{ e.firstName }} {{ e.lastName }}</td>
+        <td>{{ e.email }}</td>
+       <td>
+        <a [routerLink]="['/employees/edit', e.employeeId]" class="btn edit-btn">Edit</a>
+        <button class="btn delete-btn" (click)="deactivateEmployee(e.employeeId)">Delete</button>
+      </td>
+
+      </tr>
+    </tbody>
+  </table>
+</div>

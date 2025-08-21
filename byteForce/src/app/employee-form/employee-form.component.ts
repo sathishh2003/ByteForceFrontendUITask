@@ -42,13 +42,29 @@ export class EmployeeFormComponent implements OnInit {
     if (this.form.invalid) return;
 
     if (this.isEdit) {
-      this.service.update(this.empId!, this.form.value).subscribe(() => {
-        this.router.navigate(['/employees']);
-      });
+        this.service.update(this.empId!, this.form.value).subscribe({
+      next: () => {
+        alert("Data Updated successfully!");
+      this.router.navigateByUrl('/employees');
+      },
+      error: (err) => {
+        console.error('Error updating employee:', err);
+        alert('Failed to update data. Please try again!');
+      }
+    });
+
     } else {
-      this.service.create(this.form.value).subscribe(() => {
-        this.router.navigate(['/employees']);
-      });
+     this.service.create(this.form.value).subscribe({
+  next: (res) => {
+    alert(res); 
+    this.router.navigate(['/employees']);
+  },
+  error: (err) => {
+    console.error('Error creating employee:', err);
+    alert('Failed to create employee');
+  }
+  });
+
     }
   }
 }
