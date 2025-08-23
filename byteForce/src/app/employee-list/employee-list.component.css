@@ -43,7 +43,19 @@ h2 {
   color: white;
 }
 
+.actions-bar{
+display: flex;
+justify-content: space-between;
+
+}
+
 .edit-btn {
   background: #ffc107;
+  color: black;
+}
+
+.delete-btn{
+  margin-left: 10px;
+  background: rgb(255, 27, 27);
   color: black;
 }

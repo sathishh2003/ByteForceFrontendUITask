@@ -1,8 +1,18 @@
 <div class="employee-container">
   <h2>Employees</h2>
-  <button routerLink="/employees/create" class="btn add-btn">Add Employee</button>
+  <div class="actions-bar">
+    <input
+      type="text"
+      placeholder="Search by name or email..."
+      [(ngModel)]="searchText"
+      class="search-box"
+    />
+     
+    <button routerLink="/employees/create" class="btn add-btn">Add Employee</button>
+      
+  </div>
 
-  <table class="employee-table" *ngIf="employees.length > 0">
+  <table class="employee-table" *ngIf="filteredEmployees.length > 0; else noData">
     <thead>
       <tr>
         <th>Id</th>
@@ -12,16 +22,19 @@
       </tr>
     </thead>
     <tbody>
-      <tr *ngFor="let e of employees">
+      <tr *ngFor="let e of filteredEmployees">
         <td>{{ e.employeeId }}</td>
         <td>{{ e.firstName }} {{ e.lastName }}</td>
         <td>{{ e.email }}</td>
-       <td>
-        <a [routerLink]="['/employees/edit', e.employeeId]" class="btn edit-btn">Edit</a>
-        <button class="btn delete-btn" (click)="deactivateEmployee(e.employeeId)">Delete</button>
-      </td>
-
+        <td>
+          <a [routerLink]="['/employees/edit', e.employeeId]" class="btn edit-btn">Edit</a>
+          <button class="btn delete-btn" (click)="deactivateEmployee(e.employeeId)">Delete</button>
+        </td>
       </tr>
     </tbody>
   </table>
+
+  <ng-template #noData>
+    <p>No employees found.</p>
+  </ng-template>
 </div>
