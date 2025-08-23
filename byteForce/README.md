@@ -1,27 +1,37 @@
-# ByteForce
+Setup Instructions
+==================
+    Backend (ASP.NET Core Web API)
+        Clone the repository
+            git clone <repo-url>
+            cd EmployeeManagement.API
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.11.
+    Update appsettings.json with your SQL Server connection string.
+        Apply migrations and create the database:
+        dotnet ef database update
 
-## Development server
+    Run the API:
+        dotnet run
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+🔹 Frontend (Angular)
+=====================
+    Navigate to the Angular project:
+        cd EmployeeManagement.UI
+    
+    Install dependencies:
+        npm install
 
-## Code scaffolding
+    Update environment.ts with your API base URL.
+    Run the Angular application:
+        ng serve
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+🔹 Database
+============
+The project uses Entity Framework Core Code First with migrations.
+Running dotnet ef database update will create the required Employees table.
 
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Assumptions
+=============
+Email must be unique (validated both in DB and API).
+Soft delete is handled by setting IsActive = 0 using the PUT API, instead of a separate DELETE endpoint.
+CreatedDate is automatically set by the database.
+Default employee status is active (IsActive = 1).
