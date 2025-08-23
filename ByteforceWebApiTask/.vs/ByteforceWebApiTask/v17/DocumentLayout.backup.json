@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\migrations\\20250820201818_adduniquecontrainstforemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:migrations\\20250820201818_adduniquecontrainstforemail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\nlog.config||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:nlog.config||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\byteforcewebapitask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:byteforcewebapitask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\dto_s\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:dto_s\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\migrations\\20250820144146_initialmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:migrations\\20250820144146_initialmigration.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\migrations\\20250820144146_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:migrations\\20250820144146_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820175519_changeDatatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250820175519_changeDatatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\dto_s\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:dto_s\\createemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\dto_s\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:dto_s\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\repositories\\iemployeereposiroty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:repositories\\iemployeereposiroty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820131402_initialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250820131402_initialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820130107_initialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250820130107_initialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820125312_initialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250820125312_initialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|c:\\users\\sathishkumar\\source\\repos\\byteforcewebapitask\\migrations\\20250820175834_changedatatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECD5FD5-9495-4896-A6ED-34FE02040538}|ByteforceWebApiTask.csproj|solutionrelative:migrations\\20250820175834_changedatatype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:29:16.059Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAD4vyMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:06:00.184Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250820201818_addUniqueContrainstForEmail.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820201818_addUniqueContrainstForEmail.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820201818_addUniqueContrainstForEmail.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820201818_addUniqueContrainstForEmail.cs",
+              "RelativeToolTip": "Migrations\\20250820201818_addUniqueContrainstForEmail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T20:18:19.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwCEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:10:09.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:41:39.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:21:27.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "nlog.config",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\nlog.config",
+              "RelativeDocumentMoniker": "nlog.config",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\nlog.config",
+              "RelativeToolTip": "nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-20T19:07:03.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Entities\\Employee.cs",
+              "RelativeToolTip": "Entities\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:10:56.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20250820175519_changeDatatype.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820175519_changeDatatype.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820175519_changeDatatype.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820175519_changeDatatype.cs",
+              "RelativeToolTip": "Migrations\\20250820175519_changeDatatype.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAewBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:55:20.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "nlog.config",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\nlog.config",
+              "RelativeDocumentMoniker": "nlog.config",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\nlog.config",
+              "RelativeToolTip": "nlog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-20T19:00:25.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Dto_s\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "Dto_s\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Dto_s\\EmployeeDto.cs",
+              "RelativeToolTip": "Dto_s\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:15:43.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ByteforceWebApiTask.csproj",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\ByteforceWebApiTask.csproj",
+              "RelativeDocumentMoniker": "ByteforceWebApiTask.csproj",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\ByteforceWebApiTask.csproj",
+              "RelativeToolTip": "ByteforceWebApiTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-20T12:37:13.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250820175834_changeDatatype.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820175834_changeDatatype.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820175834_changeDatatype.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820175834_changeDatatype.cs",
+              "RelativeToolTip": "Migrations\\20250820175834_changeDatatype.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:58:34.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250820144146_initialMigration.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820144146_initialMigration.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820144146_initialMigration.Designer.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820144146_initialMigration.Designer.cs",
+              "RelativeToolTip": "Migrations\\20250820144146_initialMigration.Designer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAnwCUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:56:25.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAnwCAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:58:11.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Dto_s\\CreateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "Dto_s\\CreateEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Dto_s\\CreateEmployeeDto.cs",
+              "RelativeToolTip": "Dto_s\\CreateEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:16:16.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250820144146_initialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820144146_initialMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820144146_initialMigration.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820144146_initialMigration.cs",
+              "RelativeToolTip": "Migrations\\20250820144146_initialMigration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAjwBgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T14:41:47.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateEmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Dto_s\\UpdateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "Dto_s\\UpdateEmployeeDto.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Dto_s\\UpdateEmployeeDto.cs",
+              "RelativeToolTip": "Dto_s\\UpdateEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:17:08.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-20T12:58:08.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250820130107_initialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820130107_initialMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820130107_initialMigration.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820130107_initialMigration.cs",
+              "RelativeToolTip": "Migrations\\20250820130107_initialMigration.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:01:07.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250820131402_initialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820131402_initialMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820131402_initialMigration.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820131402_initialMigration.cs",
+              "RelativeToolTip": "Migrations\\20250820131402_initialMigration.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T13:14:02.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IEmployeeReposiroty.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Repositories\\IEmployeeReposiroty.cs",
+              "RelativeDocumentMoniker": "Repositories\\IEmployeeReposiroty.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Repositories\\IEmployeeReposiroty.cs",
+              "RelativeToolTip": "Repositories\\IEmployeeReposiroty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:19:11.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250820125312_initialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820125312_initialMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820125312_initialMigration.cs",
+              "ToolTip": "C:\\Users\\SATHISHKUMAR\\source\\repos\\ByteforceWebApiTask\\Migrations\\20250820125312_initialMigration.cs",
+              "RelativeToolTip": "Migrations\\20250820125312_initialMigration.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T12:53:14.243Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
